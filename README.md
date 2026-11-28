@@ -39,3 +39,7 @@ Other reproducibility packages from this research line:
 - [fluidc-registry-placement](https://github.com/luisdknob/fluidc-registry-placement): IC2E 2021, community-based placement of container registries on edge networks.
 - [infrastructure-aware-edge-scheduling](https://github.com/luisdknob/infrastructure-aware-edge-scheduling): ISCC 2021, Infrastructure Aware container scheduling for edge computing.
 - [dlsla-edge-scheduling](https://github.com/luisdknob/dlsla-edge-scheduling): UCC 2021, a multi-objective genetic scheduler for deployment latency SLAs.
+
+## License
+
+The code is released under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE).
