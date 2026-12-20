@@ -4,7 +4,7 @@ This repository contains the POX multipath controller and Mininet topology for t
 
 Eduardo Germano da Silva, Luis Augusto Dias Knob, Juliano Araujo Wickboldt, Luciano Paschoal Gaspary, Lisandro Zambenedetti Granville, and Alberto Schaeffer-Filho (2015). *Capitalizing on SDN-Based SCADA Systems: An Anti-Eavesdropping Case-Study*. IFIP/IEEE International Symposium on Integrated Network Management. [Paper](https://doi.org/10.1109/INM.2015.7140289)
 
-[IM 2015 project page and reproduction guide](https://luisdknob.github.io/projects/im-2015-scada/).
+[IM 2015 project page and reproduction guide](https://luisdknob.github.io/projects/OS-AI/im-2015-scada/).
 
 ## Release Note
 
